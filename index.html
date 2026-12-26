@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no" />
+  <title>Harvest & Hollow</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main id="game-shell">
+    <canvas id="game" width="1280" height="720" aria-label="Harvest and Hollow game"></canvas>
+
+    <section id="hud" aria-live="polite">
+      <div class="brand"><span class="brand-mark">✦</span><b>HARVEST &amp; HOLLOW</b></div>
+      <div class="stats">
+        <div class="stat coin"><span>●</span><strong id="coins">40</strong></div>
+        <div class="stat hearts"><span>♥</span><strong id="hearts">5</strong></div>
+        <div class="stat day"><span id="phaseIcon">☀</span><strong id="dayText">DAY 1</strong></div>
+      </div>
+    </section>
+
+    <section id="actionBar">
+      <button class="tool active" data-tool="hoe" title="Till soil"><canvas width="48" height="48"></canvas><small>HOE</small></button>
+      <button class="tool" data-tool="seed" title="Plant seeds"><canvas width="48" height="48"></canvas><small>SEED</small><em id="seedCount">8</em></button>
+      <button class="tool" data-tool="water" title="Water crops"><canvas width="48" height="48"></canvas><small>WATER</small></button>
+      <button class="tool" data-tool="harvest" title="Harvest ripe crops"><canvas width="48" height="48"></canvas><small>HAND</small></button>
+      <span class="divider"></span>
+      <button class="tool tower" data-tool="tower" title="Place archer tower"><canvas width="48" height="48"></canvas><small>TOWER</small><em id="towerCount">2</em></button>
+      <button class="tool tower" data-tool="wall" title="Place stone wall"><canvas width="48" height="48"></canvas><small>WALL</small><em id="wallCount">4</em></button>
+    </section>
+
+    <section id="nightPanel">
+      <div>
+        <span id="nightEyebrow">THE HOLLOW APPROACHES</span>
+        <h2 id="nightTitle">Nightfall</h2>
+      </div>
+      <button id="nightButton">Begin night</button>
+    </section>
+
+    <section id="toast"></section>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>
